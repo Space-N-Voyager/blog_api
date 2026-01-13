@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Post</title>
+</head>
+<body>
+  <h1>Edit Post</h1>
+
+  <form id="edit-post-form">
+    <label>
+      Title
+      <input type="text" id="title" required />
+    </label>
+
+    <br /><br />
+
+    <label>
+      Content
+      <textarea id="content" rows="10" required></textarea>
+    </label>
+
+    <br /><br />
+
+    <button type="submit">Update Post</button>
+  </form>
+
+  <p id="status"></p>
+
+  <a href="dashboard.html">← Back to Dashboard</a>
+
+  <script type="module" src="js/edit-post.js"></script>
+</body>
+</html>
